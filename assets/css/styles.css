@@ -172,6 +172,22 @@ body.ready .hero-title .line:nth-child(2) .word:nth-child(2) { animation-delay: 
   background: linear-gradient(transparent, rgba(0,0,0,0.85));
 }
 
+/* ---------------- Scanning ---------------- */
+.section-scan { position: relative; overflow: clip; background: linear-gradient(180deg, var(--bg-3), var(--bg-2)); }
+.section-scan .container { position: relative; z-index: 2; }
+
+.scan-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.scan-card { border: 1px solid var(--line); background: rgba(18,18,20,0.9); padding: 2rem 1.5rem; transition: border-color 0.3s ease, transform 0.3s ease; }
+.scan-card:hover { border-color: var(--amber); transform: translateY(-4px); }
+.scan-num { font-family: var(--serif); font-size: 2.4rem; color: var(--amber); display: block; line-height: 1; }
+.scan-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; margin: 0.8rem 0 0.6rem; }
+.scan-card p { color: var(--ink-dim); margin: 0 0 1.2rem; }
+.scan-specs { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.scan-specs li { color: var(--ink-faint); font-size: 0.85rem; padding-left: 1.4rem; position: relative; }
+.scan-specs li::before { content: "—"; position: absolute; left: 0; color: var(--amber); font-size: 0.75rem; }
+.scan-cta { margin-top: 3rem; text-align: center; color: var(--ink-dim); font-size: 1.05rem; }
+.scan-cta a { color: var(--amber); }
+
 /* ---------------- Workshops ---------------- */
 .section-workshops { position: relative; overflow: clip; }
 .parallax-bg { position: absolute; inset: -15% 0; background-size: cover; background-position: center; will-change: transform; }
@@ -254,7 +270,7 @@ body.ready .hero-title .line:nth-child(2) .word:nth-child(2) { animation-delay: 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 960px) {
   .story-grid, .print-grid, .contact { grid-template-columns: 1fr; }
-  .workshop-cards, .reel-track, .bts-band, .price-wrap, .grid-3 { grid-template-columns: 1fr; }
+  .workshop-cards, .scan-services, .reel-track, .bts-band, .price-wrap, .grid-3 { grid-template-columns: 1fr; }
   .dot-nav { display: none; }
   .frame-tall img, .frame-tall video { aspect-ratio: 16 / 10; }
 }
